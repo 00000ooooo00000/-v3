@@ -20,7 +20,7 @@ jobs:
         with: {python-version: '3.12'}
       - shell: bash
         run: |
-          pip install -U "yt-dlp[default]" pyinstaller
+          pip install -U "yt-dlp[default]" pywebview pyinstaller
           curl -L -o f.zip https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip
           curl -L -o d.zip https://github.com/denoland/deno/releases/latest/download/deno-x86_64-pc-windows-msvc.zip
           7z e f.zip -obin ffmpeg.exe ffprobe.exe ffplay.exe -r
